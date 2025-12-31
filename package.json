@@ -20,6 +20,6 @@
   },
   "homepage": "https://github.com/Caterpie-poke/LearningHistory#readme",
   "dependencies": {
-    "truffle-hdwallet-provider": "^1.0.10"
+    "truffle-hdwallet-provider": "^1.0.17"
   }
 }
